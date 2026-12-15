@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>DG Interiors — Interior design and turnkey interior works</title>
+<meta name="description" content="DG Interiors designs and builds modular kitchens, wardrobes, TV units, false ceilings and complete home interiors, from first sketch to final handover." />
+<meta name="theme-color" content="#08130c" />
+<meta property="og:title" content="DG Interiors — Interior design and turnkey interior works" />
+<meta property="og:description" content="Modular kitchens, wardrobes, ceilings and complete home interiors, designed and built end to end." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="css/style.css" />
+<noscript><style>.loader{display:none!important}.reveal,.split .w>span{opacity:1!important;transform:none!important}body.loading{overflow:auto!important}</style></noscript>
+</head>
+<body class="loading">
+
+<!-- Loader: cabinet doors open onto the studio -->
+<div class="loader" id="loader" aria-live="polite">
+  <div class="door door-l"></div><div class="door door-r"></div>
+  <div class="loader-inner">
+    <svg class="loader-mark" viewBox="0 0 120 60" aria-hidden="true">
+      <g class="bars"><rect x="0" y="6" width="5" height="48"/><rect x="9" y="6" width="5" height="48"/><rect x="18" y="6" width="5" height="48"/><rect x="27" y="6" width="5" height="48"/></g>
+      <text x="40" y="45" class="mark-t">DG</text>
+    </svg>
+    <div class="loader-bar"><span id="loaderBar"></span></div>
+    <p class="loader-txt">Opening the studio <span id="loaderPct">0</span>%</p>
+  </div>
+</div>
+
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="DG Interiors — back to top">
+    <svg viewBox="0 0 34 24" class="brand-mark" aria-hidden="true"><g fill="currentColor"><rect x="0" y="2" width="2.2" height="20"/><rect x="4" y="2" width="2.2" height="20"/><rect x="8" y="2" width="2.2" height="20"/></g><text x="13" y="19" class="bm-t">DG</text></svg>
+    <span class="brand-word">Interiors</span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#studio">Studio</a><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+    <span class="nav-ind" id="navInd"></span>
+  </nav>
+  <a href="#contact" class="btn btn-brass btn-sm magnetic nav-cta">Book a consultation</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#studio">Studio</a><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact" class="mm-cta">Plan my space</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO — scroll-driven walk into the designer's desk -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="hero-sticky">
+      <canvas id="scene" data-cursor="Drag" aria-label="Interactive 3D sofa. Drag to rotate." role="img"></canvas>
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-copy is-on" data-stage="0">
+        <p class="kicker">Interior design studio</p>
+        <h1 class="display split" data-split>Spaces that feel<br>made for you.</h1>
+        <p class="lead">Kitchens, wardrobes, ceilings and complete homes — designed at our desk, built on your site.</p>
+        <div class="hero-ctas">
+          <a href="#work" class="btn btn-brass magnetic">See our work</a>
+          <a href="#contact" class="btn btn-ghost magnetic">Plan my space</a>
+        </div>
+      </div>
+      <div class="hero-copy" data-stage="1">
+        <p class="kicker">At the desk</p>
+        <h2 class="display sm">Every room starts<br>as a conversation.</h2>
+        <p class="lead">Drag the sofa to turn it. Fabric, finish and proportion are decided here, before anything is built.</p>
+      </div>
+      <div class="hero-copy" data-stage="2">
+        <p class="kicker">In the detail</p>
+        <h2 class="display sm">Material, proportion,<br>detail.</h2>
+        <p class="lead">One team carries the drawing all the way to handover.</p>
+        <a href="#studio" class="btn btn-ghost magnetic">Enter the studio</a>
+      </div>
+
+      <!-- 3D hotspots (positioned by the scene) -->
+      <div class="hotspots" aria-hidden="false">
+        <button class="hotspot" data-hs="0" type="button"><i></i><span class="hs-card"><b>Fabric</b>Chosen against your light, not a sample card.</span></button>
+        <button class="hotspot" data-hs="1" type="button"><i></i><span class="hs-card"><b>Proportion</b>Sized to the room, down to the centimetre.</span></button>
+        <button class="hotspot" data-hs="2" type="button"><i></i><span class="hs-card"><b>Detail</b>Stitching, legs and joints signed off in 3D.</span></button>
+      </div>
+
+      <div class="hero-hud">
+        <div class="hud-block"><span class="hud-k">Scene</span><span class="hud-v" id="hudStage">01 / 03</span></div>
+        <div class="hud-progress" aria-hidden="true"><span id="hudBar"></span></div>
+        <div class="hud-block hud-end"><span class="hud-k">Scroll</span><span class="hud-v">to walk in</span></div>
+      </div>
+      <div class="hero-hint" id="dragHint" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M7 8l-3 4 3 4M17 8l3 4-3 4"/></svg>Drag to rotate</div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>Modular kitchens</span><i></i><span>Wardrobes</span><i></i><span>False ceilings</span><i></i><span>TV and media units</span><i></i><span>Crockery units</span><i></i><span>Full home interiors</span><i></i><span>Office fit-outs</span><i></i>
+    <span>Modular kitchens</span><i></i><span>Wardrobes</span><i></i><span>False ceilings</span><i></i><span>TV and media units</span><i></i><span>Crockery units</span><i></i><span>Full home interiors</span><i></i><span>Office fit-outs</span><i></i>
+  </div></div>
+
+  <!-- STUDIO (ivory — the 30%) -->
+  <section class="section on-ivory studio" id="studio">
+    <div class="container studio-grid">
+      <div class="studio-copy">
+        <p class="kicker reveal">The studio</p>
+        <h2 class="h2 split" data-split>We design it.<br>We build it.<br>You live in it.</h2>
+        <p class="reveal">DG Interiors is a design-and-build studio. One team takes your home from an empty shell to a finished, lived-in space: measured drawings, 3D visuals, material selection, factory-made modular furniture, on-site carpentry, ceilings, lighting and the final clean-up.</p>
+        <p class="reveal">No juggling contractors. No surprises on the bill. One accountable partner, and a home that works as well as it looks.</p>
+        <ul class="checks reveal">
+          <li>Measured drawings and 3D views</li>
+          <li>Factory-finished modules</li>
+          <li>On-site carpentry and finishing</li>
+          <li>One supervisor from start to handover</li>
+        </ul>
+        <div class="stats">
+          <div class="stat reveal"><span class="num" data-count="250">0</span><span class="unit">+</span><p>Projects delivered</p></div>
+          <div class="stat reveal"><span class="num" data-count="10">0</span><span class="unit">yrs</span><p>Hands-on experience</p></div>
+          <div class="stat reveal"><span class="num" data-count="45">0</span><span class="unit">days</span><p>Typical kitchen handover</p></div>
+        </div>
+      </div>
+      <div class="studio-media">
+        <figure class="frame f-a reveal" data-parallax="0.06"><img src="assets/images/dg_work_7.jpg" alt="Back-lit marble TV unit" loading="lazy" data-label="dg_work_7.jpg" /></figure>
+        <figure class="frame f-b reveal" data-parallax="-0.08"><img src="assets/images/dg_work_2.jpg" alt="Sage wardrobe with arched cane panels" loading="lazy" data-label="dg_work_2.jpg" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker reveal">What we do</p>
+        <h2 class="h2 split" data-split>Every kind of interior work,<br>under one roof.</h2>
+      </div>
+      <div class="svc-wrap">
+        <div class="svc-list" id="svcList">
+          <article class="svc is-active" data-idx="0" data-plan="Modular kitchen">
+            <button class="svc-head" type="button" aria-expanded="true"><h3>Modular kitchens</h3><span class="plus" aria-hidden="true"></span></button>
+            <div class="svc-body"><div><p>L, U, parallel and island layouts with soft-close hardware, quartz tops and handle-less profiles.</p><img class="svc-inline" src="assets/images/dg_work_5.jpg" alt="" loading="lazy" data-label="dg_work_5.jpg" /><button class="link-btn" type="button" data-plan-btn>Plan this</button></div></div>
+          </article>
+          <article class="svc" data-idx="1" data-plan="Wardrobes">
+            <button class="svc-head" type="button" aria-expanded="false"><h3>Wardrobes and storage</h3><span class="plus" aria-hidden="true"></span></button>
+            <div class="svc-body"><div><p>Sliding, hinged and walk-in wardrobes in cane, glass, lacquer and laminate finishes.</p><img class="svc-inline" src="assets/images/dg_work_2.jpg" alt="" loading="lazy" data-label="dg_work_2.jpg" /><button class="link-btn" type="button" data-plan-btn>Plan this</button></div></div>
+          </article>
+          <article class="svc" data-idx="2" data-plan="TV / living unit">
+            <button class="svc-head" type="button" aria-expanded="false"><h3>TV and living units</h3><span class="plus" aria-hidden="true"></span></button>
+            <div class="svc-body"><div><p>Back-lit media walls, display shelving and crockery units built around how you live.</p><img class="svc-inline" src="assets/images/dg_work_7.jpg" alt="" loading="lazy" data-label="dg_work_7.jpg" /><button class="link-btn" type="button" data-plan-btn>Plan this</button></div></div>
+          </article>
+          <article class="svc" data-idx="3" data-plan="False ceiling">
+            <button class="svc-head" type="button" aria-expanded="false"><h3>False ceilings and lighting</h3><span class="plus" aria-hidden="true"></span></button>
+            <div class="svc-body"><div><p>Gypsum and POP ceilings, cove lighting, profile lights and statement patterns.</p><img class="svc-inline" src="assets/images/dg_work_4.jpg" alt="" loading="lazy" data-label="dg_work_4.jpg" /><button class="link-btn" type="button" data-plan-btn>Plan this</button></div></div>
+          </article>
+          <article class="svc" data-idx="4" data-plan="Full home">
+            <button class="svc-head" type="button" aria-expanded="false"><h3>Full home interiors</h3><span class="plus" aria-hidden="true"></span></button>
+            <div class="svc-body"><div><p>Turnkey 1–4 BHK and villa interiors: furniture, paint, wallpaper, electrical and décor.</p><img class="svc-inline" src="assets/images/dg_work_1.jpg" alt="" loading="lazy" data-label="dg_work_1.jpg" /><button class="link-btn" type="button" data-plan-btn>Plan this</button></div></div>
+          </article>
+          <article class="svc" data-idx="5" data-plan="Office / commercial">
+            <button class="svc-head" type="button" aria-expanded="false"><h3>Commercial and office</h3><span class="plus" aria-hidden="true"></span></button>
+            <div class="svc-body"><div><p>Workstations, reception desks, cabins and retail fit-outs delivered on schedule.</p><img class="svc-inline" src="assets/images/dg_work_6.jpg" alt="" loading="lazy" data-label="dg_work_6.jpg" /><button class="link-btn" type="button" data-plan-btn>Plan this</button></div></div>
+          </article>
+        </div>
+        <aside class="svc-panel" id="svcPanel" aria-hidden="true">
+          <div class="brackets"><i></i><i></i><i></i><i></i></div>
+          <img src="assets/images/dg_work_5.jpg" alt="" loading="lazy" data-label="dg_work_5.jpg" class="on" />
+          <img src="assets/images/dg_work_2.jpg" alt="" loading="lazy" data-label="dg_work_2.jpg" />
+          <img src="assets/images/dg_work_7.jpg" alt="" loading="lazy" data-label="dg_work_7.jpg" />
+          <img src="assets/images/dg_work_4.jpg" alt="" loading="lazy" data-label="dg_work_4.jpg" />
+          <img src="assets/images/dg_work_1.jpg" alt="" loading="lazy" data-label="dg_work_1.jpg" />
+          <img src="assets/images/dg_work_6.jpg" alt="" loading="lazy" data-label="dg_work_6.jpg" />
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section work" id="work">
+    <div class="container">
+      <div class="section-head row">
+        <div>
+          <p class="kicker reveal">Completed sites</p>
+          <h2 class="h2 split" data-split>Real homes.<br>Real handovers.</h2>
+        </div>
+        <div class="filters reveal" id="filters" role="tablist" aria-label="Filter projects">
+          <button class="active" data-f="all" role="tab" aria-selected="true">All</button>
+          <button data-f="kitchen" role="tab" aria-selected="false">Kitchens</button>
+          <button data-f="wardrobe" role="tab" aria-selected="false">Wardrobes</button>
+          <button data-f="living" role="tab" aria-selected="false">Living</button>
+          <button data-f="ceiling" role="tab" aria-selected="false">Ceilings</button>
+        </div>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure class="tile tall" data-cat="wardrobe" data-cursor="View" tabindex="0" role="button" aria-label="Open: Sage and cane arch wardrobe"><img src="assets/images/dg_work_2.jpg" alt="Sage wardrobe with arched cane panels" loading="lazy" data-label="dg_work_2.jpg" /><figcaption><span>Wardrobe</span>Sage and cane arch wardrobe</figcaption></figure>
+        <figure class="tile wide" data-cat="kitchen" data-cursor="View" tabindex="0" role="button" aria-label="Open: Soft-grey L kitchen"><img src="assets/images/dg_work_5.jpg" alt="Grey L-shaped kitchen with quartz top" loading="lazy" data-label="dg_work_5.jpg" /><figcaption><span>Kitchen</span>Soft-grey L kitchen, terrazzo quartz</figcaption></figure>
+        <figure class="tile tall" data-cat="kitchen" data-cursor="View" tabindex="0" role="button" aria-label="Open: Teal parallel kitchen"><img src="assets/images/dg_work_8.jpg" alt="Teal parallel kitchen with patterned backsplash" loading="lazy" data-label="dg_work_8.jpg" /><figcaption><span>Kitchen</span>Teal parallel kitchen</figcaption></figure>
+        <figure class="tile" data-cat="living" data-cursor="View" tabindex="0" role="button" aria-label="Open: Back-lit marble TV wall"><img src="assets/images/dg_work_7.jpg" alt="Back-lit marble TV unit" loading="lazy" data-label="dg_work_7.jpg" /><figcaption><span>Living</span>Back-lit marble TV wall</figcaption></figure>
+        <figure class="tile tall" data-cat="kitchen" data-cursor="View" tabindex="0" role="button" aria-label="Open: Champagne gloss L kitchen"><img src="assets/images/dg_work_3.jpg" alt="Champagne gloss L kitchen" loading="lazy" data-label="dg_work_3.jpg" /><figcaption><span>Kitchen</span>Champagne gloss L kitchen</figcaption></figure>
+        <figure class="tile" data-cat="ceiling" data-cursor="View" tabindex="0" role="button" aria-label="Open: Geometric kids-room ceiling"><img src="assets/images/dg_work_4.jpg" alt="Geometric false ceiling" loading="lazy" data-label="dg_work_4.jpg" /><figcaption><span>Ceiling</span>Geometric kids-room ceiling</figcaption></figure>
+        <figure class="tile wide" data-cat="living" data-cursor="View" tabindex="0" role="button" aria-label="Open: Walnut and white crockery unit"><img src="assets/images/dg_work_1.jpg" alt="Walnut and white crockery unit" loading="lazy" data-label="dg_work_1.jpg" /><figcaption><span>Living</span>Walnut and white crockery unit</figcaption></figure>
+        <figure class="tile tall" data-cat="wardrobe" data-cursor="View" tabindex="0" role="button" aria-label="Open: Open study and storage wall"><img src="assets/images/dg_work_6.jpg" alt="Open shelving storage unit" loading="lazy" data-label="dg_work_6.jpg" /><figcaption><span>Storage</span>Open study and storage wall</figcaption></figure>
+      </div>
+      <div class="work-cta reveal"><p>Like what you see? Tell us about your space.</p><a href="#contact" class="btn btn-brass magnetic">Plan my space</a></div>
+    </div>
+  </section>
+
+  <!-- PROCESS (ivory) -->
+  <section class="section on-ivory process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker reveal">How it works</p>
+        <h2 class="h2 split" data-split>From first call<br>to keys in hand.</h2>
+      </div>
+      <ol class="steps" id="steps">
+        <span class="steps-line" aria-hidden="true"><span id="stepsFill"></span></span>
+        <li class="step reveal"><span class="step-n">1</span><div><h3>Meet and measure</h3><p>A free consultation and site visit to measure, listen and understand your routine.</p></div></li>
+        <li class="step reveal"><span class="step-n">2</span><div><h3>Design and 3D</h3><p>Layouts, 3D views and a material board, revised until it feels exactly right.</p></div></li>
+        <li class="step reveal"><span class="step-n">3</span><div><h3>Transparent quote</h3><p>Itemised pricing with brands, finishes and timelines in writing. No hidden extras.</p></div></li>
+        <li class="step reveal"><span class="step-n">4</span><div><h3>Build and install</h3><p>Factory-finished modules plus on-site craft, with a dedicated supervisor.</p></div></li>
+        <li class="step reveal"><span class="step-n">5</span><div><h3>Handover</h3><p>Deep clean, a walkthrough, and a warranty that keeps us accountable.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PROMISES -->
+  <section class="section promises" id="promises">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker reveal">Our promise</p>
+        <h2 class="h2 split" data-split>What you can<br>hold us to.</h2>
+      </div>
+      <div class="cards">
+        <article class="card spot reveal"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="5"/><path d="M5 28c1-6 5-9 11-9s10 3 11 9"/></svg><h3>One accountable team</h3><p>Design, carpentry, electrical and finishing under one roof, with one person to call.</p></article>
+        <article class="card spot reveal"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="4" width="20" height="24" rx="2"/><path d="M11 11h10M11 16h10M11 21h6"/></svg><h3>Itemised written quotes</h3><p>Every brand, finish and timeline on paper before work starts.</p></article>
+        <article class="card spot reveal"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12l12-7 12 7v14H4z"/><path d="M12 26V16h8v10"/></svg><h3>Factory-finished modules</h3><p>Precision-made furniture that goes in clean, fast and quietly.</p></article>
+        <article class="card spot reveal"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z"/><path d="M11 16l4 4 7-8"/></svg><h3>Warranty in writing</h3><p>A handover you can rely on, with support after the keys are yours.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section voices" id="voices" aria-label="Client voices">
+    <div class="container">
+      <div class="voices-card spot" id="quotes">
+        <div class="quote-track">
+          <blockquote class="quote is-active"><p>The cane wardrobe is the first thing every guest asks about. DG understood the look before I could even explain it.</p><cite>Homeowner, 3 BHK</cite></blockquote>
+          <blockquote class="quote"><p>Kitchen delivered on the promised date, every drawer soft-close, site left spotless. Rare in this industry.</p><cite>Homeowner, 2 BHK</cite></blockquote>
+          <blockquote class="quote"><p>One team for ceiling, TV wall, wardrobes and paint. Zero coordination headaches for us.</p><cite>Villa owner</cite></blockquote>
+        </div>
+        <div class="quote-ctrl">
+          <button class="icon-btn" id="qPrev" aria-label="Previous testimonial"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="quote-dots" id="quoteDots"><button class="active" aria-label="Testimonial 1"></button><button aria-label="Testimonial 2"></button><button aria-label="Testimonial 3"></button></div>
+          <button class="icon-btn" id="qNext" aria-label="Next testimonial"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container faq-grid">
+      <div>
+        <p class="kicker reveal">Questions</p>
+        <h2 class="h2 split" data-split>Before you<br>get in touch.</h2>
+        <p class="reveal muted">Can't find your answer? Message us and a designer will reply within a day.</p>
+      </div>
+      <div class="acc" id="acc">
+        <div class="acc-item"><button class="acc-q" aria-expanded="false"><span>How much will my interior cost?</span><span class="plus" aria-hidden="true"></span></button><div class="acc-a"><div><p>It depends on size, materials and finishes. After the site visit you receive an itemised quote, so you can see where every rupee goes and adjust scope to fit your budget.</p></div></div></div>
+        <div class="acc-item"><button class="acc-q" aria-expanded="false"><span>How long does a project take?</span><span class="plus" aria-hidden="true"></span></button><div class="acc-a"><div><p>A single kitchen or wardrobe takes weeks; a full home takes longer. You get a dated schedule in writing before work begins, and your supervisor keeps you updated.</p></div></div></div>
+        <div class="acc-item"><button class="acc-q" aria-expanded="false"><span>Do you handle design and execution both?</span><span class="plus" aria-hidden="true"></span></button><div class="acc-a"><div><p>Yes. Design, 3D views, manufacturing, installation and finishing are handled by one team, so nothing gets lost between a designer and a contractor.</p></div></div></div>
+        <div class="acc-item"><button class="acc-q" aria-expanded="false"><span>Can I change the design after approval?</span><span class="plus" aria-hidden="true"></span></button><div class="acc-a"><div><p>Small changes are easy before manufacturing starts. We flag the cost and timeline impact of any change before going ahead.</p></div></div></div>
+        <div class="acc-item"><button class="acc-q" aria-expanded="false"><span>Is there a warranty?</span><span class="plus" aria-hidden="true"></span></button><div class="acc-a"><div><p>Yes. Your handover includes a written warranty, and we stay reachable after the keys are yours.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / planner -->
+  <section class="section contact" id="contact">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="container contact-grid">
+      <div class="contact-copy">
+        <p class="kicker reveal">Start your project</p>
+        <h2 class="h2 split" data-split>Let's design<br>your space.</h2>
+        <p class="reveal lead">Answer three quick questions. We'll call you back within a day with ideas and a ballpark estimate.</p>
+        <ul class="contact-list reveal">
+          <li><span>Call</span><a href="tel:+910000000000" data-cfg="phone">+91 00000 00000</a></li>
+          <li><span>Email</span><a href="mailto:hello@dginteriors.in" data-cfg="email">hello@dginteriors.in</a></li>
+          <li><span>Studio</span>Visits by appointment</li>
+        </ul>
+      </div>
+      <form class="planner reveal" id="planner" novalidate aria-label="Project planner">
+        <div class="planner-top"><span id="stepLabel">Step 1 of 3</span><div class="planner-bar"><span id="plannerBar"></span></div></div>
+        <div class="pstep active" data-step="1">
+          <h3>What are we designing?</h3><p class="hint">Pick everything that applies.</p>
+          <div class="chips" data-name="space">
+            <button type="button">Modular kitchen</button><button type="button">Wardrobes</button><button type="button">TV / living unit</button><button type="button">False ceiling</button><button type="button">Full home</button><button type="button">Office / commercial</button>
+          </div>
+          <p class="err-msg" id="err1" role="alert"></p>
+        </div>
+        <div class="pstep" data-step="2">
+          <h3>Home size and budget</h3>
+          <div class="chips single" data-name="size"><button type="button">1 BHK</button><button type="button">2 BHK</button><button type="button">3 BHK</button><button type="button">4 BHK / Villa</button></div>
+          <label class="range-label" for="budget">Budget <strong id="budgetOut">₹5 lakh</strong></label>
+          <input type="range" min="1" max="30" value="5" id="budget" />
+        </div>
+        <div class="pstep" data-step="3">
+          <h3>Where can we reach you?</h3>
+          <label class="fld"><span>Name</span><input class="field" name="name" autocomplete="name" required /></label>
+          <label class="fld"><span>Phone</span><input class="field" name="phone" type="tel" inputmode="tel" autocomplete="tel" required /></label>
+          <label class="fld"><span>Area or city</span><input class="field" name="city" autocomplete="address-level2" /></label>
+          <p class="err-msg" id="err3" role="alert"></p>
+        </div>
+        <div class="pstep done" data-step="4">
+          <div class="tick"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3>Your brief is ready.</h3>
+          <p class="muted" id="summary"></p>
+          <div class="done-actions"><a class="btn btn-brass" id="waLink" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn btn-ghost-dark" id="mailLink">Email instead</a></div>
+        </div>
+        <div class="planner-nav"><button type="button" class="btn btn-ghost-dark" id="prevBtn">Back</button><button type="button" class="btn btn-brass" id="nextBtn">Continue</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="f-brand">
+      <span class="logo-badge"><img src="assets/images/dg_work_9.jpg" alt="DG Interiors logo" loading="lazy" data-hide-on-error /></span>
+      <p>Design-and-build interiors for homes and workplaces.</p>
+    </div>
+    <div><h4>Explore</h4><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+    <div><h4>Contact</h4><a href="tel:+910000000000" data-cfg="phone">+91 00000 00000</a><a href="mailto:hello@dginteriors.in" data-cfg="email">hello@dginteriors.in</a></div>
+    <div><h4>Ready?</h4><a href="#contact" class="btn btn-brass btn-sm">Book a consultation</a></div>
+  </div>
+  <div class="container wordmark" aria-hidden="true">DG Interiors</div>
+  <div class="container footer-bottom"><span>© <span id="yr"></span> DG Interiors. All rights reserved.</span><a href="#top">Back to top</a></div>
+</footer>
+
+<a href="#contact" class="float-cta magnetic" id="floatCta">Plan my space</a>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project viewer" aria-hidden="true">
+  <button class="lb-close" aria-label="Close viewer">×</button>
+  <button class="lb-nav lb-prev" aria-label="Previous project"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <figure><img alt="" /><figcaption><span id="lbCap"></span><span id="lbCount"></span></figcaption></figure>
+  <button class="lb-nav lb-next" aria-label="Next project"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<script src="js/scene.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
